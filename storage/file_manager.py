@@ -13,7 +13,7 @@ def load_users():
         try:
             raw = json.load(f)
         except json.JSONDecodeError:
-            return {}
+            return {}   
 
     users = {}
     for username, data in raw.items():
